@@ -1,6 +1,6 @@
 Índice
 
-1. Información de la empreza
+1. Información de la empresa
     1. Datos de la empresa
     2. Misión
     3. Visión
