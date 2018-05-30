@@ -9,3 +9,5 @@
     2. Descripción de las funciones
 3. Planteamiento del problema
     1. Hipotesís
+4. Descripción del problema
+5. 
