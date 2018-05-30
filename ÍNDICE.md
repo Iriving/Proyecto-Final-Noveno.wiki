@@ -11,4 +11,4 @@
     1. Hipotesís
 4. Descripción del problema
 5. Marco teórico
-6. 
+6. Propuesta de solusión
