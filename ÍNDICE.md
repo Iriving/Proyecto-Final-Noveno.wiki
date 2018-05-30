@@ -10,4 +10,5 @@
 3. Planteamiento del problema
     1. Hipotesís
 4. Descripción del problema
-5. 
+5. Marco teórico
+6. 
